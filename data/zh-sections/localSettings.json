@@ -1,0 +1,296 @@
+{
+  "sections": {
+    "general": "通用",
+    "planInformation": "套餐信息",
+    "extensions": "扩展",
+    "agents": "智能体",
+    "devinLocal": "Devin 本地版",
+    "configuration": "配置",
+    "models": "模型",
+    "authentication": "身份验证",
+    "editor": "编辑器",
+    "userInterface": "用户界面",
+    "devinTab": "Devin 标签页",
+    "browser": "浏览器",
+    "shortcuts": "快捷键",
+    "advanced": "高级"
+  },
+  "common": {
+    "on": "开",
+    "off": "关",
+    "ok": "确定",
+    "cancel": "取消",
+    "retry": "重试",
+    "reload": "重新加载",
+    "enable": "启用",
+    "disable": "禁用",
+    "yes": "是",
+    "no": "否",
+    "backToSettings": "返回设置"
+  },
+  "general": {
+    "customizeIcon": {
+      "label": "自定义应用图标",
+      "description": "从几个预设的 Devin Desktop 图标中选择",
+      "action": "自定义"
+    },
+    "openEditorSettings": {
+      "label": "打开编辑器设置",
+      "description": "通用编辑器偏好设置在单独页面中打开",
+      "action": "打开"
+    }
+  },
+  "shortcuts": {
+    "viewAll": {
+      "label": "查看所有 Devin 快捷键",
+      "action": "查看全部"
+    }
+  },
+  "browser": {
+    "chatLinksInBrowserTab": {
+      "label": "在“浏览器”标签页中打开链接",
+      "description": "在 Devin Desktop 中，将聊天和右侧面板中的链接在与聊天相邻的“浏览器”标签页中打开",
+      "promptTitle": "在“浏览器”标签页中打开链接？",
+      "promptDescription": "聊天和右侧面板中的链接将在与聊天相邻的“浏览器”标签页中打开。你可以在应用设置中更改此项。",
+      "promptTurnOn": "开启"
+    }
+  },
+  "editorUi": {
+    "scrollToNextHunk": {
+      "label": "接受后滚动到下一个差异",
+      "description": "接受当前差异后自动滚动到下一个差异"
+    },
+    "diffZones": {
+      "label": "智能体差异区域",
+      "description": "为智能体文件编辑显示带接受/拒绝控件的交互式差异区域"
+    }
+  },
+  "chisel": {
+    "description": "这些设置仅适用于 Devin 本地版",
+    "descriptionWithPath": "这些设置仅适用于 Devin 本地版，并保存到 <fileLink>{{path}}</fileLink>",
+    "allow": {
+      "label": "允许",
+      "description": "始终允许的工具和命令模式。更改对新会话生效"
+    },
+    "deny": {
+      "label": "拒绝",
+      "description": "始终拒绝的工具和命令模式。更改对新会话生效"
+    },
+    "ask": {
+      "label": "询问",
+      "description": "需要确认的工具和命令模式。更改对新会话生效"
+    },
+    "ruleFormatHint": "使用 Exec(git push)、ExecExact(git status)、Read(/path/**)、Write(/path/**)、Fetch(domain:example.com)，或工具名如 web_search 或 mcp__server__tool。",
+    "subagents": {
+      "label": "子智能体（预览）",
+      "description": "允许智能体将工作委派给子智能体。组织策略优先"
+    },
+    "configFile": {
+      "label": "配置文件",
+      "action": "在编辑器中打开 config.json"
+    }
+  },
+  "listRow": {
+    "add": "添加",
+    "addItemTo": "向 {{id}} 添加项目",
+    "import": "导入",
+    "export": "导出",
+    "resetToDefaults": "恢复默认设置",
+    "noItems": "暂无项目",
+    "notApplied": "（未应用）",
+    "team": "（团队）",
+    "wildcardWarning": "通配符将匹配所有命令",
+    "wildcardWarningLabel": "通配符警告",
+    "invalidItem": "不是有效的模式，因此不会生效。{{hint}}",
+    "invalidItemLabel": "无效模式警告",
+    "importSkipped_one": "已跳过 {{count}} 个无效模式的条目：{{values, list}}。{{hint}}",
+    "importSkipped_other": "已跳过 {{count}} 个无效模式的条目：{{values, list}}。{{hint}}",
+    "editItem": "编辑 {{value}}",
+    "removeItem": "移除 {{value}}",
+    "itemValue": "项目值"
+  },
+  "dropdown": {
+    "availableWithPro": "Pro 版可用"
+  },
+  "agents": {
+    "searchPlaceholder": "搜索智能体...",
+    "noAgents": "没有可用的智能体",
+    "noMatchingAgents": "没有匹配的智能体",
+    "enabled": "已启用",
+    "failed": "失败",
+    "optionsFor": "{{name}} 的选项",
+    "removeAsPreferred": "取消首选",
+    "setAsPreferred": "设为首选",
+    "hideConfiguration": "隐藏配置",
+    "configure": "配置",
+    "notificationsEnabledToast": "已启用智能体通知。当智能体会话结束或需要你输入时会通知你。",
+    "envVars": {
+      "title": "环境变量",
+      "add": "添加环境变量",
+      "empty": "暂无环境变量",
+      "nameLabel": "名称",
+      "nameRequired": "需要填写名称",
+      "addButton": "添加",
+      "valueLabel": "值"
+    },
+    "shareTerminalActivity": {
+      "label": "共享终端活动",
+      "description": "让 Devin 看到你集成终端中的命令和输出"
+    },
+    "shareUserEdits": {
+      "label": "共享用户编辑",
+      "description": "让 Devin 看到你在工作区中编辑和创建的文件，并允许 Devin Cloud 会话在本机读取文件时读取未保存的编辑",
+      "descriptionLocalOnly": "让 Devin 看到你在工作区中编辑和创建的文件"
+    },
+    "runSaveActions": {
+      "label": "对智能体编辑运行保存操作",
+      "description": "Devin 编辑文件时运行保存时格式化和保存时代码操作（例如 gofmt）"
+    },
+    "agentWindowLocation": {
+      "label": "智能体命令中心位置",
+      "description": "智能体命令中心的打开位置",
+      "currentWindow": "当前窗口",
+      "separateWindow": "单独窗口"
+    },
+    "keepWindowWorkspace": {
+      "label": "在智能体命令中心保留工作区",
+      "description": "显示窗口自身的文件夹，而不是活动会话的文件夹"
+    },
+    "notifications": {
+      "label": "智能体通知",
+      "description": "当智能体会话在后台结束或需要你输入时通知你"
+    },
+    "remoteHosts": {
+      "label": "远程智能体主机",
+      "description": "通过 SSH 连接到远程机器上的智能体"
+    },
+    "remoteHostsAutoConnect": {
+      "label": "启动时连接",
+      "description": "启动时自动连接已保存的主机"
+    }
+  },
+  "planInfo": {
+    "currentPlan": "当前套餐",
+    "usage": "用量",
+    "unlimited": "无限制",
+    "creditsTooltip": "使用高级模型发送的每条消息都会消耗取决于模型的额度。该数量可在模型下拉列表中看到。",
+    "creditsLeft": "剩余额度",
+    "viewBreakdown": "查看明细",
+    "closeBreakdown": "关闭明细",
+    "promptCreditsLeft": "剩余提示额度",
+    "addOnCreditsAvailable": "可用附加额度",
+    "purchaseCredits": "购买额度",
+    "enableAutoRefill": "启用自动充值",
+    "referralBonus": "推荐好友订阅付费套餐，可获得 250 点奖励附加额度",
+    "trialEndsInDuration": "试用将在 <duration>{{duration}}</duration> 后结束",
+    "creditsRenewPlanEndsInDuration": "额度每月重置。套餐将在 <duration>{{duration}}</duration> 后结束",
+    "days_one": "{{count}} 天",
+    "days_other": "{{count}} 天",
+    "upgradeForCredits": "升级以获得更多高级额度",
+    "needMoreCredits": "需要更多额度？点击这里"
+  },
+  "auth": {
+    "row": {
+      "label": "身份验证",
+      "description": "隔离网络版 Devin 智能体的许可证和单点登录状态"
+    },
+    "description": "隔离网络版 Devin 智能体的身份验证——涵盖本机上的 Devin 本地版和 devin CLI。不涉及任何 Cognition 服务器；登录使用你组织的身份提供商或离线许可证文件。",
+    "loading": "正在加载身份验证状态…",
+    "loadError": "无法从智能体加载身份验证状态。请确认内置 Devin 智能体正在运行。",
+    "degraded": "由于以下问题，智能体以降级状态启动；在修复之前新会话将被阻止。安装有效许可证会立即生效；其他修复需要重启智能体。",
+    "sso": {
+      "title": "单点登录",
+      "signedIn": "已登录",
+      "signedOut": "未登录",
+      "identityProvider": "身份提供商：{{issuer}}",
+      "signedInAs": "登录身份：{{identity}}",
+      "groups": "组：{{groups}}",
+      "sessionExpires": "会话过期时间：{{expiry}}",
+      "signIn": "登录",
+      "signInAgain": "重新登录",
+      "waitingForBrowser": "正在等待浏览器登录…",
+      "refresh": "刷新",
+      "browserHint": "将在此机器上打开浏览器窗口，以通过你的身份提供商完成登录。",
+      "signInFailed": "登录失败。"
+    },
+    "license": {
+      "title": "许可证",
+      "valid": "有效",
+      "invalid": "无效",
+      "fromEnv": "（来自 DEVIN_LICENSE_FILE）",
+      "seat": "席位：{{seat}}",
+      "account": "账户：{{account}}",
+      "expires": "到期时间：{{expiry}}",
+      "expiresInDays": "（{{days}} 天后）",
+      "renewalWarning": "此许可证即将到期。请从企业门户获取续期许可证并在下方安装。",
+      "install": "安装许可证文件",
+      "fileInputLabel": "许可证文件",
+      "installing": "正在验证并安装…",
+      "dropHint": "将 .devin-onprem-license 文件拖到此处，或点击浏览",
+      "installed": "许可证已安装到 {{path}}。新会话将立即使用它。",
+      "notAccepted": "许可证文件未被接受。",
+      "readFailed": "无法读取所选文件。"
+    }
+  },
+  "models": {
+    "row": {
+      "label": "模型设置",
+      "description": "配置 Devin 可用的本地模型端点"
+    },
+    "title": "模型设置",
+    "description": "模型设置适用于隔离网络版 Devin 智能体——涵盖本机上的 Devin 本地版和 devin CLI。更改将在智能体重启后生效。",
+    "loading": "正在加载模型设置…",
+    "loadError": "无法从智能体加载模型设置。请确认内置 Devin 智能体正在运行；如果启动失败，请在终端中运行 <code>devin models validate</code> 和 <code>devin airgap doctor</code> 查看底层错误。",
+    "agentUnreachable": "内置 Devin 智能体当前无法访问。未保存的编辑会保留，待其重新运行后可保存。",
+    "validateCliHint": "在修复上述所有诊断问题之前，智能体无法使用这些模型设置。同样的检查可在终端中通过 <code>devin models validate</code> 运行；有关 schema v0 格式及如何迁移旧文件，请参阅模型文件参考。",
+    "rawJsonParseError": "原始 JSON 必须首先解析为包含 \"models\" 数组的对象。",
+    "fromEnv": "（来自 DEVIN_MODELS_FILE）",
+    "fileMissing": "—— 文件尚不存在",
+    "unreadable": "模型文件存在但无法读取，因此无法在此编辑。请修复磁盘上的文件（检查权限和编码），然后重新加载。",
+    "openFile": "打开文件",
+    "rawContentsLabel": "模型文件内容",
+    "noModels": "尚未配置模型。使用“新建模型”开始。",
+    "resultsStale": "这些结果早于你最近的编辑。请重新验证以刷新。",
+    "diagnosticModel": "[模型 '{{name}}']",
+    "valid": "有效——未发现问题",
+    "saved": "已保存到 {{path}}。请重启智能体以应用新的模型设置。",
+    "saveFailed": "保存失败：{{message}}。如果文件不可写，请将 DEVIN_MODELS_FILE 设置为可写路径，或请管理员更新。",
+    "conflict": "模型文件自加载后在磁盘上已更改，保存会覆盖这些更改。请重新加载以获取更改，然后重新应用你的编辑。",
+    "requestFailed": "请求失败：{{message}}。请确认内置 Devin 智能体正在运行，然后重试。",
+    "validate": "验证",
+    "newModel": "新建模型",
+    "save": "保存",
+    "editAsModels": "按模型编辑",
+    "editRawJson": "编辑原始 JSON",
+    "default": "默认",
+    "tabCompletion": "Tab 补全",
+    "edit": "编辑",
+    "allModels": "← 所有模型",
+    "makeDefault": "设为默认",
+    "remove": "移除",
+    "testTooltip": "测试智能体启动时加载的配置；保存并重启智能体以测试更改",
+    "test": "测试",
+    "testing": "测试中…",
+    "connected": "已连接",
+    "testFailed": "测试失败",
+    "latency": "（{{ms}} 毫秒）",
+    "testRequestFailed": "测试请求失败：{{message}}。请确认内置 Devin 智能体正在运行。",
+    "fields": {
+      "name": "模型名称",
+      "displayName": "显示名称",
+      "baseUrl": "基础 URL",
+      "apiKeyEnv": "API 密钥环境变量",
+      "api": "API",
+      "maxContextTokens": "最大上下文令牌数",
+      "maxOutputTokens": "最大输出令牌数"
+    },
+    "api": {
+      "chatCompletions": "对话补全",
+      "responses": "Responses"
+    },
+    "metadata": {
+      "title": "元数据",
+      "configFile": "配置文件"
+    }
+  }
+}

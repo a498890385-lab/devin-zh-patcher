@@ -1,0 +1,21 @@
+{
+  "byStatus": "按状态",
+  "created": "创建时间",
+  "direction": "方向",
+  "display": "显示",
+  "displayProperties": "显示属性",
+  "exportToCsv": "导出为 CSV",
+  "flatList": "平铺列表",
+  "grouping": "分组",
+  "newestFirst": "最新优先",
+  "noGrouping": "不分组",
+  "oldestFirst": "最早优先",
+  "playbook": "剧本",
+  "prs": "PR",
+  "sortBy": "排序方式",
+  "tags": "标签",
+  "treeView": "树状视图",
+  "updated": "更新时间",
+  "user": "用户",
+  "view": "视图"
+}

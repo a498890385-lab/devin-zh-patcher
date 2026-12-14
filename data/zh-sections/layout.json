@@ -1,0 +1,22 @@
+{
+  "copyLink": "复制 {{title}} 的链接",
+  "close": "关闭",
+  "closeOthers": "关闭其他",
+  "closeRight": "关闭右侧",
+  "closeAll": "全部关闭",
+  "closeSelected_one": "关闭 {{count}} 个标签页",
+  "closeSelected_other": "关闭 {{count}} 个标签页",
+  "terminalTitle": "终端 {{number}}",
+  "newTerminal": "新建终端",
+  "hideTerminal": "隐藏终端",
+  "terminalTabs": "终端",
+  "expandTerminalFullWidth": "将终端展开至全宽",
+  "moveTerminalToRightPane": "将终端移至右侧面板",
+  "sessionTerminals": "会话终端",
+  "remoteTerminal": "远程终端",
+  "moveTerminalToPanel": "移至终端面板",
+  "killTerminal": "终止 {{title}}",
+  "renameTerminal": "终端名称",
+  "remoteTerminalError": "无法在远程机器上启动终端",
+  "retry": "重试"
+}
